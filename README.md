@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0219-contains-duplicate-ii) |
+| [0435-non-overlapping-intervals](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0435-non-overlapping-intervals) |
 | [0912-sort-an-array](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0912-sort-an-array) |
 ## Two Pointers
 |  |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0217-contains-duplicate) |
+| [0435-non-overlapping-intervals](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0435-non-overlapping-intervals) |
 | [0912-sort-an-array](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
 |  |
@@ -107,8 +109,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0120-triangle) |
+| [0435-non-overlapping-intervals](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0435-non-overlapping-intervals) |
 ## Sliding Window
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0219-contains-duplicate-ii) |
+## Greedy
+|  |
+| ------- |
+| [0435-non-overlapping-intervals](https://github.com/jiyakataria288/LeetCode-Solution/tree/master/0435-non-overlapping-intervals) |
 <!---LeetCode Topics End-->
